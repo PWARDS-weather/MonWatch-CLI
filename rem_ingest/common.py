@@ -5,10 +5,12 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 #
 # Licensed under the GNU General Public License v3.0 or later only.
-# See LICENSE.txt. Official copies are only those published at
+# See LICENSE.txt. Official downloads are this GitHub repository and other
+# files PWARDS-weather itself publishes:
 # https://github.com/PWARDS-weather/MonWatch-CLI
-# PWARDS-weather is not liable for modified files or copies that were not
-# downloaded from that page, including harm from hacking or malware.
+# PWARDS-weather is not liable for modified files that were not downloaded
+# from official PWARDS or that GitHub page, including harm from hacking
+# or malware in those builds.
 # =============================================================================
 import os
 import io

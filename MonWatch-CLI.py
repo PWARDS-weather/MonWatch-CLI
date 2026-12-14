@@ -17,11 +17,11 @@
 # pwards.sci@gmail.com if you want a change in the official repository.
 # See CONTRIBUTING.md.
 #
-# Official copies are only those published at
-# https://github.com/PWARDS-weather/MonWatch-CLI
-# PWARDS-weather is not liable for modified files, repacks, or copies that
-# were not downloaded from that official GitHub repository, including harm
-# from hacking or malware in unofficial builds.
+# Official downloads are this GitHub repository and other files PWARDS-weather
+# itself publishes: https://github.com/PWARDS-weather/MonWatch-CLI
+# PWARDS-weather is not liable for modified files that were not downloaded
+# from official PWARDS or that GitHub page, including harm from hacking
+# or malware in those builds.
 #
 # =============================================================================
 

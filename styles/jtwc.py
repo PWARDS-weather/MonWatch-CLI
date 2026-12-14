@@ -10,9 +10,10 @@
 # (C) 2025-2026 PWARDS-weather
 # Licensed under the GNU General Public License v3.0 or later only
 # (GPL-3.0-or-later). See LICENSE.txt.
-# Official copies: https://github.com/PWARDS-weather/MonWatch-CLI
-# PWARDS-weather is not liable for modified files or copies that were not
-# downloaded from that official GitHub page, including harm from hacking
-# or malware in unofficial builds.
+# Official downloads: https://github.com/PWARDS-weather/MonWatch-CLI
+# and other files PWARDS-weather itself publishes.
+# PWARDS-weather is not liable for modified files that were not downloaded
+# from official PWARDS or that GitHub page, including harm from hacking
+# or malware in those builds.
 #
 # =============================================================================

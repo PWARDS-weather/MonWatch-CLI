@@ -2,10 +2,11 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 #
 # Licensed under the GNU General Public License v3.0 or later only.
-# Official copies: https://github.com/PWARDS-weather/MonWatch-CLI
-# PWARDS-weather is not liable for modified files or copies that were not
-# downloaded from that official GitHub page, including harm from hacking
-# or malware in unofficial builds.
+# Official downloads: https://github.com/PWARDS-weather/MonWatch-CLI
+# and other files PWARDS-weather itself publishes.
+# PWARDS-weather is not liable for modified files that were not downloaded
+# from official PWARDS or that GitHub page, including harm from hacking
+# or malware in those builds.
 #
 # Ground-based ingest modules for MonWatch-CLI / the PWARDS ecosystem:
 #   dropsonde   - dropsonde observation ingest
