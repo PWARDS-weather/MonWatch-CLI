@@ -7,29 +7,21 @@
 #
 # (C) 2025-2026 PWARDS-weather
 #
-# SPDX-License-Identifier: Apache-2.0 OR GPL-3.0-or-later
+# SPDX-License-Identifier: GPL-3.0-or-later
 #
-# This project is dual-licensed. You may use, modify, and distribute this
-# software under the terms of EITHER:
+# Licensed under the GNU General Public License v3.0 or later only.
+# See LICENSE.txt. You do not have to notify PWARDS-weather before you
+# modify or share this program under the GPL.
 #
-#   * the Apache License, Version 2.0
-#     <http://www.apache.org/licenses/LICENSE-2.0>, OR
-#   * the GNU General Public License, Version 3.0 or later
-#     <https://www.gnu.org/licenses/gpl-3.0.txt>.
+# A heads-up is appreciated, not required. Open a pull request or email
+# pwards.sci@gmail.com if you want a change in the official repository.
+# See CONTRIBUTING.md.
 #
-# You are not required to comply with both -- choose whichever license suits
-# your use. See LICENSE.txt in the project root for the full text of both
-# licenses and the copyright notice.
-#
-# ---------------------------------------------------------------------------
-# A request (not a legal condition) from the maintainers:
-#   If you intend to modify, redistribute, or build on MonWatch-CLI, we would
-#   appreciate a heads-up so we can coordinate upstream changes. Please open
-#   an issue or PR at <https://github.com/PWARDS-weather/MonWatch-UI> or mail
-#   pwards.sci@gmail.com. This is a courtesy, not a license term -- you are
-#   free to use, modify, and redistribute under Apache-2.0 or GPL-3.0 without
-#   notifying anyone.
-# ---------------------------------------------------------------------------
+# Official copies are only those published at
+# https://github.com/PWARDS-weather/MonWatch-CLI
+# PWARDS-weather is not liable for modified files, repacks, or copies that
+# were not downloaded from that official GitHub repository, including harm
+# from hacking or malware in unofficial builds.
 #
 # =============================================================================
 

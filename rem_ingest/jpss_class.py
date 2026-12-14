@@ -2,12 +2,13 @@
 # rem_ingest/jpss_class.py — NOAA CLASS JPSS archive ingest for MonWatch-CLI
 #
 # (C) 2025-2026 PWARDS-weather
-# SPDX-License-Identifier: Apache-2.0 OR GPL-3.0-or-later
+# SPDX-License-Identifier: GPL-3.0-or-later
 #
-# Dual-licensed. You may use, modify, and distribute this package under the
-# terms of EITHER the Apache License, Version 2.0, or the GNU General Public
-# License, Version 3.0 or later — not both. See LICENSE.txt in the project
-# root for the full license texts and the copyright notice.
+# Licensed under the GNU General Public License v3.0 or later only.
+# See LICENSE.txt. Official copies are only those published at
+# https://github.com/PWARDS-weather/MonWatch-CLI
+# PWARDS-weather is not liable for modified files or copies that were not
+# downloaded from that page, including harm from hacking or malware.
 # =============================================================================
 import os
 import re

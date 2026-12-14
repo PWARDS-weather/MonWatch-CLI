@@ -6,7 +6,7 @@ CLI tool for servers and automated systems. Part of the PWARDS ecosystem. Genera
 
 > **Developed by [PWARDS-weather](https://github.com/PWARDS-weather)** — Pasacao Weather Atmospheric and Real-Time Data System  
 > **Established**: 2025  
-> Dual-licensed Apache-2.0 / GPL-3.0 (same as MonWatch-UI)
+> Licensed under **GPL-3.0-or-later** only (same as MonWatch-UI).
 
 ---
 
@@ -250,5 +250,25 @@ star-trackpass=password
 ---
 
 > This is a branch of the traditional UI version (MonWatch-UI). The CLI was created to accelerate R&D and automation. Some advanced UI features are still being restored or re-implemented in modular form.
+
+## License
+
+MonWatch-CLI is licensed under the **GNU General Public License v3.0 or later** only (`GPL-3.0-or-later`). The Apache License does not apply.
+
+You may use, modify, and share it under the GPL without notifying PWARDS-weather first. That is not a license violation. If you want a change in the official repository, open a pull request or email pwards.sci@gmail.com. That request is a courtesy. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+Full text: [LICENSE](LICENSE) (same text as [LICENSE.txt](LICENSE.txt)).
+
+### Official copies, and copies that are not ours
+
+The only official source is:
+
+https://github.com/PWARDS-weather/MonWatch-CLI
+
+**PWARDS-weather is not liable for modified files, installers, repacks, forks, or any other copy that was not downloaded from that official GitHub page.** Unofficial or modified builds can include malware or be altered for hacking. Harm from those copies — including broken systems, stolen accounts, lost data, or misuse — is not PWARDS-weather's responsibility. If you did not get the program from the link above, do not trust it.
+
+This notice does not add a condition to the GPL. Sections 15 and 16 of the LICENSE also give the program with no warranty.
+
+---
 
 *MonWatch-CLI Server Automation System — PWARDS ECOSYSTEM — © 2025-2026 PWARDS-weather*

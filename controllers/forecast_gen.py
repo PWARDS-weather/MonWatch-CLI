@@ -8,7 +8,11 @@
 #         FORECAST GENERATION UNDER CONSTRUCTION :3
 #
 # (C) 2025-2026 PWARDS-weather
-# This project is dual-licensed under the Apache License, Version 2.0, and the 
-# GNU General Public License, Version 3.0 (SAME AS MONWATCH-UI)
+# Licensed under the GNU General Public License v3.0 or later only
+# (GPL-3.0-or-later). See LICENSE.txt.
+# Official copies: https://github.com/PWARDS-weather/MonWatch-CLI
+# PWARDS-weather is not liable for modified files or copies that were not
+# downloaded from that official GitHub page, including harm from hacking
+# or malware in unofficial builds.
 #
 # =============================================================================
