@@ -261,11 +261,13 @@ Full text: [LICENSE](LICENSE) (same text as [LICENSE.txt](LICENSE.txt)).
 
 ### Official copies, and copies that are not ours
 
-The only official source is:
+Official copies are files PWARDS-weather itself publishes. That means this GitHub repository, including its releases:
 
 https://github.com/PWARDS-weather/MonWatch-CLI
 
-**PWARDS-weather is not liable for modified files, installers, repacks, forks, or any other copy that was not downloaded from that official GitHub page.** Unofficial or modified builds can include malware or be altered for hacking. Harm from those copies — including broken systems, stolen accounts, lost data, or misuse — is not PWARDS-weather's responsibility. If you did not get the program from the link above, do not trust it.
+and any other download page PWARDS-weather actually operates.
+
+**PWARDS-weather is not liable for modified files that were not downloaded from official PWARDS or that GitHub page.** Those builds can include malware or be altered for hacking. Harm from them — including broken systems, stolen accounts, lost data, or misuse — is not PWARDS-weather's responsibility. If a modified copy did not come from official PWARDS or the GitHub page above, do not trust it.
 
 This notice does not add a condition to the GPL. Sections 15 and 16 of the LICENSE also give the program with no warranty.
 

@@ -10,8 +10,8 @@ If you want a change included upstream, open a pull request on this repository o
 
 ## Unofficial or modified copies
 
-PWARDS-weather is not liable for modified files or builds that were not downloaded from:
+PWARDS-weather is not liable for modified files that were not downloaded from official PWARDS or from:
 
 https://github.com/PWARDS-weather/MonWatch-CLI
 
-Copies from anywhere else, including modified files, repacks, and mirrors, might contain malware or be altered for hacking. Damage from those copies is not PWARDS-weather's responsibility.
+Modified copies from anywhere else might contain malware or be altered for hacking. Damage from those files is not PWARDS-weather's responsibility.
